@@ -4,7 +4,7 @@
 
 ## ️Table of Contents
 
-- [📚 Open books](#open-books)
+- [📚 Open books](#-open-books)
 - [🎯 Key Skills](#key-skills)
 - [🧠 Final Projects](#final-projects-include)
 - [🌐 Python Stack](#python-stack)
