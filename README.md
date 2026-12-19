@@ -4,6 +4,7 @@
 
 ## ️Table of Contents
 
+- [📚 Open books](#open-books)
 - [🎯 Key Skills](#key-skills)
 - [🧠 Final Projects](#final-projects-include)
 - [🌐 Python Stack](#python-stack)
@@ -23,6 +24,17 @@
 - [📂 task_11 — Sentiment Analysis, Text Mining & RNN (Spacy)](#task_11--sentiment-analysis-text-mining-and-rnn-spacy)
 - [📂 task_12 — DEM Accuracy & ICESat-2 Ground Profile Extraction](#task_12--dem-accuracy-assessment-and-icesat-2-ground-profile-extraction)
 ---
+
+## 📚 Open books
+
+Free books by the author on [nikoriak.dev](https://nikoriak.dev/en/books/) (in Ukrainian, with Google Colab notebooks):
+
+| Book | What it covers |
+|---|---|
+| [Python Fundamentals](https://nikoriak.dev/python-fundamentals/) | from the first program to OOP, algorithms and concurrency |
+| [Data Science & Visualization](https://nikoriak.dev/data-science-visualization/) | pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit and Dash dashboards |
+| [Django: Notes Chat App](https://nikoriak.dev/notes_chat_app/) | Django from basics to production: ORM, REST API, WebSocket chat, Celery, Docker (also in English) |
+| [FastAPI: News Hub](https://nikoriak.dev/news_hub/) | FastAPI from types and Pydantic to Docker, Compose and CI/CD |
 
 ## Key Skills
 - Regression, Kalman filtering, anomaly detection
